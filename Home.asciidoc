@@ -1,6 +1,7 @@
 = Welcome to the WPS wiki. =
 
 Deploy Request Example:
+[source,xml]
 ----
 <wps:DeployProcess  service="WPS" version="2.0.0" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:eoc="http://www.opengis.net/wps/2.0/profile/tb13/eoc" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <wps:ProcessOffering  jobControlOptions="async-execute dismiss" outputTransmission="value reference">
@@ -133,6 +134,7 @@ Deploy Request Example:
 
 
 DeployProcess Response Example:
+[source,xml]
 ----
 <ns:DeployResult xmlns:ns="http://www.opengis.net/wps/2.0">
    <ns:DeploymentDone>true</ns:DeploymentDone>
@@ -140,6 +142,7 @@ DeployProcess Response Example:
 ----
 
 Execute Request Example:
+[source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="async"  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -163,7 +166,7 @@ Execute Request Example:
 </wps:Execute>
 ----
 Execute Response Example:
-
+[source,xml]
 ----
 <wps:StatusInfo xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <wps:JobID>a6493d14-0d1b-4c27-89ad-9ce02ebb5e6f</wps:JobID>
