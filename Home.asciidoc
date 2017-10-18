@@ -91,51 +91,51 @@ For readability the ApplicationContext shown above was extracted from the previo
 [source,xml]
 ----
 <eoc:ApplicationContext>
-					<feed xmlns="http://www.w3.org/2005/Atom" xmlns:owc="http://www.opengis.net/owc/1.0" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://www.ogcnetwork.net/schemas/atom/2005/atom.xsd">
-						<title>EOC Land Cover Application Package</title>
-						<subtitle type="text">Landcover EOC APP PKG</subtitle>
-						<id>http://www.opengis.net/tb13/eoc/examples/app_pkg/langcover</id>
-						<updated>2017-08-15T01:28:00Z</updated>
-						<link rel="profile" href="http://www.opengis.net/spec/owc-atom/1.0/req/core" title="This file is compliant with version 1.0 of OGC Context"/>
-						<author>
-							<name>Panagiotis (Peter) A. Vretanos</name>
-						</author>
-						<entry>
-							<title>EOC Land Cover Application</title>
-							<id>http://www.opengis.net/tb13/eoc/LandCover</id>
-							<updated>2017-09-04T15:23:09Z</updated>
-							<content type="html">EOC Land Cover Application &lt;br/&gt; Lang Cover Mapping is based on the Sentinel-2 processing workflow generated for the F-TEP platform.</content>
-							<!-- DockerImage offering -->
-							<owc:offering code="http://www.opengis.net/tb13/eoc/DockerImage">
-								<owc:content type="text/xml"/>
-								<ows:AdditionalParameters about="http://www.opengis.net/tb13/eoc/DockerImage">
-									<ows:AdditionalParameter>
-										<ows:Name>eoc.reference</ows:Name>
-										<ows:Value>registry.hub.docker.com/cnlspacebel/landcover</ows:Value>
-									</ows:AdditionalParameter>
-									<ows:AdditionalParameter>
-										<ows:Name>eoc.command</ows:Name>
-										<ows:Value>/home/worker/processor/workflow.sh</ows:Value>
-									</ows:AdditionalParameter>
-								</ows:AdditionalParameters>
-							</owc:offering>
-						</entry>
-						<entry>
-							<title>OpenSearch Collections</title>
-							<id>http://www.opengis.net/tb13/eoc/OS_Collections</id>
-							<updated>2017-09-04T15:23:09Z</updated>
-							<content type="html">EOC OpenSearch Collections &lt;br/&gt; Lang Cover Mapping is based on the Sentinel-2 data that can be discovered using several locations.</content>
-							<!-- OpenSearch offering for IPT Poland -->
-							<owc:offering code="http://www.opengis.net/spec/owc-atom/1.0/req/opensearch">
-								<owc:content type="application/opensearchdescription+xml" href="http://geo.spacebel.be/opensearch/description.xml?parentIdentifier=EOP%3AIPT%3ASentinel2"/>
-							</owc:offering>
-							<!-- OpenSearch offering for AWS -->
-							<owc:offering code="http://www.opengis.net/spec/owc-atom/1.0/req/opensearch">
-								<owc:content type="application/opensearchdescription+xml" href="http://geo.spacebel.be/opensearch/description.xml?parentIdentifier=EOP%3ASENTINEL-HUB%3ASentinel2"/>
-							</owc:offering>
-						</entry>
-					</feed>
-				</eoc:ApplicationContext>
+	<feed xmlns="http://www.w3.org/2005/Atom" xmlns:owc="http://www.opengis.net/owc/1.0" xml:lang="en" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.w3.org/2005/Atom http://www.ogcnetwork.net/schemas/atom/2005/atom.xsd">
+		<title>EOC Land Cover Application Package</title>
+		<subtitle type="text">Landcover EOC APP PKG</subtitle>
+		<id>http://www.opengis.net/tb13/eoc/examples/app_pkg/langcover</id>
+		<updated>2017-08-15T01:28:00Z</updated>
+		<link rel="profile" href="http://www.opengis.net/spec/owc-atom/1.0/req/core" title="This file is compliant with version 1.0 of OGC Context"/>
+		<author>
+			<name>Panagiotis (Peter) A. Vretanos</name>
+		</author>
+		<entry>
+			<title>EOC Land Cover Application</title>
+			<id>http://www.opengis.net/tb13/eoc/LandCover</id>
+			<updated>2017-09-04T15:23:09Z</updated>
+			<content type="html">EOC Land Cover Application &lt;br/&gt; Lang Cover Mapping is based on the Sentinel-2 processing workflow generated for the F-TEP platform.</content>
+			<!-- DockerImage offering -->
+			<owc:offering code="http://www.opengis.net/tb13/eoc/DockerImage">
+				<owc:content type="text/xml"/>
+				<ows:AdditionalParameters about="http://www.opengis.net/tb13/eoc/DockerImage">
+					<ows:AdditionalParameter>
+						<ows:Name>eoc.reference</ows:Name>
+						<ows:Value>registry.hub.docker.com/cnlspacebel/landcover</ows:Value>
+					</ows:AdditionalParameter>
+					<ows:AdditionalParameter>
+						<ows:Name>eoc.command</ows:Name>
+						<ows:Value>/home/worker/processor/workflow.sh</ows:Value>
+					</ows:AdditionalParameter>
+				</ows:AdditionalParameters>
+			</owc:offering>
+		</entry>
+		<entry>
+			<title>OpenSearch Collections</title>
+			<id>http://www.opengis.net/tb13/eoc/OS_Collections</id>
+			<updated>2017-09-04T15:23:09Z</updated>
+			<content type="html">EOC OpenSearch Collections &lt;br/&gt; Lang Cover Mapping is based on the Sentinel-2 data that can be discovered using several locations.</content>
+			<!-- OpenSearch offering for IPT Poland -->
+			<owc:offering code="http://www.opengis.net/spec/owc-atom/1.0/req/opensearch">
+				<owc:content type="application/opensearchdescription+xml" href="http://geo.spacebel.be/opensearch/description.xml?parentIdentifier=EOP%3AIPT%3ASentinel2"/>
+			</owc:offering>
+			<!-- OpenSearch offering for AWS -->
+			<owc:offering code="http://www.opengis.net/spec/owc-atom/1.0/req/opensearch">
+				<owc:content type="application/opensearchdescription+xml" href="http://geo.spacebel.be/opensearch/description.xml?parentIdentifier=EOP%3ASENTINEL-HUB%3ASentinel2"/>
+			</owc:offering>
+		</entry>
+	</feed>
+</eoc:ApplicationContext>
 ----
 
 DeployProcess Response Example:
