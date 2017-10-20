@@ -2,7 +2,7 @@
 
 This implementation describes the transactional extension of the WPS 2.0 (deploy and undeploy operations). 
 
-This project includes a Docker profile that allows (through the transactional extension) to deploy Docker Image on a Docker host. The sample process used by the demonstrator is the LandCover Mapping application described in these Wiki pages.
+This project includes a Docker profile that allows to deploy Docker Image on a Docker host. The sample process used by the demonstrator is the LandCover Mapping application described in these Wiki pages.
 
 Transactional WPS 2.0 schemas are provided here: https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wps.xsd[WPS 2.0 Transactional Schemas].
 
