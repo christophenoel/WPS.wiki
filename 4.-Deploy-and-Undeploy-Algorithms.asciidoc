@@ -27,7 +27,7 @@ The DeployProcess process takes as input an ApplicationPackage and returns a Dep
             <wps:Input>
                 <ows:Title>Application Package</ows:Title>
                 <ows:Abstract>A TB13 EOC application package, encoded as an ATOM-encoded OGC context document, describing the details of the application.</ows:Abstract>
-                <ows:Identifier>ApplicationPackage</ows:Identifier>
+                <ows:Identifier>applicationPackage</ows:Identifier>
                 <wps:ComplexData>
                     <wps:Format mimeType="text/xml" encoding="UTF-8"
                                 default="true"/>
@@ -36,7 +36,7 @@ The DeployProcess process takes as input an ApplicationPackage and returns a Dep
             <wps:Output>
                 <ows:Title>Deploy Process Response</ows:Title>
                 <ows:Abstract>The response to registering an application</ows:Abstract>
-                <ows:Identifier>DeployProcessResponse</ows:Identifier>
+                <ows:Identifier>deployResult</ows:Identifier>
                 <wps:ComplexData>
                     <wps:Format mimeType="text/xml" encoding="UTF-8" default="true"
                                 schema="https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd"/>
@@ -65,7 +65,7 @@ The UndeployProcess process takes as input a ProcessIdentifier and returns a Und
 		<wps:Process>
 			<ows:Title>Undeploy Process</ows:Title>
 			<ows:Abstract>This method will undeploy an application encapsulated within a Docker container that was deployed through the WPS interface.</ows:Abstract>
-			<ows:Identifier>UndeployProcess</ows:Identifier>
+			<ows:Identifier>undeployProcess</ows:Identifier>
 			<wps:Input>
 				<ows:Title>Process Identifier</ows:Title>
 				<ows:Abstract>The identifier of the process to be undeployed e.g. LandCover</ows:Abstract>
@@ -81,7 +81,7 @@ The UndeployProcess process takes as input a ProcessIdentifier and returns a Und
 			<wps:Output>
 				<ows:Title>Undeploy Process Response</ows:Title>
 				<ows:Abstract>The response to deregistering an application.</ows:Abstract>
-				<ows:Identifier>UndeployProcessResponse</ows:Identifier>
+				<ows:Identifier>undeployResult</ows:Identifier>
 				<wps:ComplexData>
 					<wps:Format mimeType="text/xml" encoding="UTF-8" default="true" schema="https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsUndeployProcess.xsd"/>
 				</wps:ComplexData>
@@ -100,10 +100,10 @@ The UndeployProcess process takes as input a ProcessIdentifier and returns a Und
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<ows:Identifier>DeployProcess</ows:Identifier>
-	<wps:Input id="ApplicationPackage">
+	<wps:Input id="applicationPackage">
 		<wps:Reference mimeType="text/xml" xlink:href="http://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml"/>
 	</wps:Input>
-	<wps:Output id="DeployProcessResponse" transmission="value"/>
+	<wps:Output id="deployResult" transmission="value"/>
 </wps:Execute>
 ----
 
@@ -116,14 +116,14 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<ows:Identifier>DeployProcess</ows:Identifier>
-	<wps:Input id="ApplicationPackage">
+	<wps:Input id="applicationPackage">
 		<wps:Data>
 			<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:georss="http://www.georss.org/georss" xmlns:gml="http://www.opengis.net/gml" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:os="http://a9.com/-/spec/opensearch/1.1/" xml:lang="en">
 				[OWS Context Feed content (removed for readability)]
 			</feed>
 		</wps:Data>
 	</wps:Input>
-	<wps:Output id="DeployProcessResponse" transmission="value"/>
+	<wps:Output id="deployResult" transmission="value"/>
 </wps:Execute>
 ----
 
@@ -133,7 +133,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 ----
 <wps:Result xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <wps:JobID>2c312c11-d178-4810-a94f-04d254cebc67</wps:JobID>
-   <wps:Output id="DeployProcessResponse">
+   <wps:Output id="deployResult">
       <wps:Data mimeType="text/xml">
          <ns:DeployResult xmlns:ns="http://www.opengis.net/wps/2.0">
             <ns:DeploymentDone>true</ns:DeploymentDone>
@@ -150,12 +150,12 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 <?xml version="1.0" encoding="UTF-8"?>
 <wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<ows:Identifier>UndeployProcess</ows:Identifier>
-	<wps:Input id="ProcessIdentifier">
+	<wps:Input id="processIdentifier">
 		<wps:Data>
 			<wps:LiteralValue>LandCover</wps:LiteralValue>
 		</wps:Data>
 	</wps:Input>
-	<wps:Output id="UndeployProcessResponse" transmission="value"/>
+	<wps:Output id="undeployResult" transmission="value"/>
 </wps:Execute>
 ----
 
@@ -165,7 +165,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 ----
 <wps:Result xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <wps:JobID>8a020613-ea6c-4449-85c4-11a6a571883a</wps:JobID>
-   <wps:Output id="UndeployProcessResponse">
+   <wps:Output id="undeployProcessResponse">
       <wps:Data mimeType="text/xml"/>
    </wps:Output>
 </wps:Result>
