@@ -21,6 +21,7 @@ The DeployProcess operation is specified by the https://raw.githubusercontent.co
 ----
 
 The deploy process operations includes the following elements:
+
 * ProcessOffering: description of the process to deploy
 * DeploymentProfile: the package or a reference to the application package. Note it also set the deployment profile name, which must be implemented by the specific implementation.
 
