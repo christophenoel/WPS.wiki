@@ -49,9 +49,9 @@ The DeployProcess takes as input an ApplicationPackage and returns a DeployProce
 
 == DeployProcess Input ==
 
-The WPS ProcessDescription of the process may be provided using the usual format (wps:ProcessOffering). Also (for some project-specific reasons) using an OWS Context format (OWC) is possible.
+The WPS ApplicationPackage is the Process Description of the WPS Process to be deployed. The package may be provided using the usual WPS format, i.e a <wps:ProcessOffering> document. 
 
-By the way, the implementation always transforms OWC document into a usual ProcessOffering (including the OWC metadata). You may compare the format looking at the LandCover example shown below :
+For some project-specific reasons, the additional OWS Context format (OWC) has been introduced. The implementation  transforms OWC document into a the usual ProcessOffering format. The OWC entries are included in the <ows:Metadata> element of the Process Description. You may compare the format looking at the LandCover example shown below :
 https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] - https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[WPS Format]
 
 == UndeployProcess Description ==
