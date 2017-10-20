@@ -2,4 +2,6 @@
 
 Use the right-side menu to navigate in the Wiki pages.
 
-This implementation describes the transaction extension of the WPS (deploy and undeploy operations) and also an alternative implementation without extending WPS 2.0 (using algorithms to deploy/undeploy).
+This implementation describes the transactional extension of the WPS 2.0 (deploy and undeploy operations). Note it also provides an alternative implementation without extending WPS 2.0 (using algorithms to deploy/undeploy).
+
+This project includes a Docker profile that allows (through the transactional extension) to deploy Docker Image on a Docker host. The sample process used by the demonstrator is the LandCover Mapping application described in these Wiki pages.
