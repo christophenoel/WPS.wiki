@@ -5,7 +5,13 @@ The description of the process may be provided using the usual format (wps:Proce
 By the way, the implementation always transforms OWC document into a usual ProcessOffering (including the OWC metadata). You may compare the format looking at the LandCover example shown below :
 https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] - https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[WPS Format]
 
-Process Description:
+= Docker Image
+
+The Docker project sources are available on GitHub. The Docker Hub automatically builds the docker image and is available on the Docker Hub. See links below:
+
+Source: https://github.com/spacebel/landcover[Git Project]
+Docker Image: https://hub.docker.com/r/cnlspacebel/landcover/[Docker Hub Project]
+= Process Description:
 [source,xml]
 ----
   <wps:ProcessOffering  jobControlOptions="async-execute dismiss" outputTransmission="value reference" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:eoc="http://www.opengis.net/wps/2.0/profile/tb13/eoc" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
