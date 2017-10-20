@@ -1,6 +1,6 @@
-= Introduction =
-Deploy and undeploy algorithms have been introduced in the context of the OGC Testbed13 project in order to provide an alternative implementation of the deployment without the need to extend WPS 2.0 specification. The process descriptions are provided below, followed by a simple example.
-# Process Description #
+Algorithms DeployProcess and UndeployProcess allows to perform the transaction operations without the need to extend the specification. Instead of new operations, the deployment and undeployment are performed using built-in processes which acts exactly the same as the transactional operations.
+
+Note the example below are based on our sample LandCover Mapping Process (https://github.com/spacebel/WPS/wiki/1.-Demonstrated-Profile---Docker-Image[described here])
 
 == Deploy ==
 
