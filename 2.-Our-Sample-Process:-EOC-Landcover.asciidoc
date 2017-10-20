@@ -4,8 +4,9 @@ Our demonstrator use the Land Cover Mapping application delivered in a Docker Im
 
 The Docker project sources are available on GitHub. The Docker Hub automatically builds the docker image and is available on the Docker Hub. See links below:
 
-Source: https://github.com/spacebel/landcover[Git Project]
-Docker Image: https://hub.docker.com/r/cnlspacebel/landcover/[Docker Hub Project]
+* Source: https://github.com/spacebel/landcover[Git Project]
+* Docker Image: https://hub.docker.com/r/cnlspacebel/landcover/[Docker Hub Project]
+
 = Process Description:
 [source,xml]
 ----
