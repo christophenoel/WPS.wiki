@@ -1,5 +1,7 @@
 = Operations
 
+The transactional extension adds 2 operations to the existing operations: DeployProcess (register and deploy an application to the backend), and UndeployProcess (unregister and undeploy the application). It also lightly modified the Capabilities response to include the supported Profiles.
+
 == Deploy
 
 The DeployProcess operation is specified by the https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd[DeployProces schema]. A skeleton of the request is shown below: 
