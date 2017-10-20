@@ -13,7 +13,7 @@ This section shows the process description (actually ProcessOffering) of the Dep
 
 == DeployProcess Description ==
 
-The DeployProcess takes as input an ApplicationPackage and returns a DeployProcessResponse output. Note that the DeployProcessResponse is exactly the transactional operation response as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd[xsd].
+The DeployProcess process takes as input an ApplicationPackage and returns a DeployProcessResponse output. Note that the DeployProcessResponse is exactly the transactional operation response (i.e. DeployResult) as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd[Deploy operation schema].
 
 [source,xml]
 ----
@@ -49,14 +49,14 @@ The DeployProcess takes as input an ApplicationPackage and returns a DeployProce
 
 == DeployProcess Input ==
 
-The WPS ApplicationPackage is the Process Description of the WPS Process to be deployed. The package shall be provided using the usual WPS format, i.e a <wps:ProcessOffering> document. 
+The WPS ApplicationPackage contains the Process Description of the WPS Process (e.g. LandCover) to be deployed. The package shall be provided using the usual WPS format, i.e a <wps:ProcessOffering> document. 
 
-For some project-specific reasons, the additional OWS Context format (OWC) has been introduced. The implementation  transforms OWC document into a the usual ProcessOffering format. The OWC entries are included in the <ows:Metadata> element of the Process Description. You may compare the format looking at the LandCover example here :
+For some project-specific reasons, the additional OWS Context format (OWC) has been introduced. The implementation  transforms OWC document into the usual ProcessOffering format. The OWC entries are included in the <ows:Metadata> element of the Process Description. You may compare the format looking at the LandCover example here :
 https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] - https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[WPS Format]
 
 == UndeployProcess Description ==
 
-The UndeployProcess takes as input an ProcessIdentifier and returns a UndeployProcessResponse output. Note that the UndeployProcessResponse is exactly the transactional operation response as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsUndeployProcess.xsd[xsd].
+The UndeployProcess process takes as input a ProcessIdentifier and returns a UndeployProcessResponse output. Note that the UndeployProcessResponse is exactly the transactional operation response (i.e. UndeployResult) as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsUndeployProcess.xsd[Undeploy operation schema].
 
 [source,xml]
 ----
