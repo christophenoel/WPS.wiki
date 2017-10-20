@@ -1,6 +1,8 @@
-The demonstrator of this implementation is based on a Docker Image of the Land Cover Mapping algorithm. Lang Cover Mapping is based on the Sentinel-2 processing workflow generated for the F-TEP platform
+Our demonstrator use the Land Cover Mapping application delivered in a Docker Image. 
 
-The description of the process may be provided using the usual format (wps:ProcessOffering), but also (for some project-specific reasons) using an OWS Context format (OWC).
+ang Cover Mapping is based on the Sentinel-2 processing workflow generated for the F-TEP platform
+
+The WPS ProcessDescription of the process may be provided using the usual format (wps:ProcessOffering). Also (for some project-specific reasons) using an OWS Context format (OWC) is possible.
 
 By the way, the implementation always transforms OWC document into a usual ProcessOffering (including the OWC metadata). You may compare the format looking at the LandCover example shown below :
 https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] - https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[WPS Format]
