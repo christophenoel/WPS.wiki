@@ -32,7 +32,7 @@ The UndeployProcess operation is specified by the https://raw.githubusercontent.
 
 = Examples 
 
-Deploy Request Example:
+== Deploy Request Example
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -170,7 +170,7 @@ For readability the ApplicationContext shown above was extracted from the previo
 </eoc:ApplicationContext>
 ----
 
-DeployProcess Response Example:
+== DeployProcess Response Example
 [source,xml]
 ----
 <ns:DeployResult xmlns:ns="http://www.opengis.net/wps/2.0">
@@ -178,7 +178,8 @@ DeployProcess Response Example:
 </ns:DeployResult>
 ----
 
-Execute Request Example:
+After deployment, the process may be executed as usual.
+== Execute Request Example
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -202,7 +203,7 @@ Execute Request Example:
 	<wps:Output id="Image_Result"  transmission="value"/>
 </wps:Execute>
 ----
-Execute Response Example:
+== Execute Response Example
 [source,xml]
 ----
 <wps:StatusInfo xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
