@@ -120,3 +120,7 @@ The Docker project sources are available on GitHub. The Docker Hub automatically
     </wps:Process>
 </wps:ProcessOffering>
 ----
+
+= Alternative Format
+
+An alternative OWS Context format has been introduced for being used with the DeployProcess algorithm. For information the example in that format is shown there: https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] 
