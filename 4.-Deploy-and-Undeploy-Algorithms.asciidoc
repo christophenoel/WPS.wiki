@@ -9,7 +9,8 @@ This section shows the process description (actually ProcessOffering) of the Dep
 * https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/DeployProcess.xml[DeployProcess XML]
 * https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/UndeployProcess.xml[UndeployProcess XML]
 
-DeployProcess description:
+== DeployProcess Description ==
+
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -42,7 +43,8 @@ DeployProcess description:
 </wps:ProcessOfferings>
 ----
 
-Undeploy
+== UndeployProcess Description ==
+
 [source,xml]
 ----
 <wps:ProcessOfferings xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd">
@@ -75,12 +77,83 @@ Undeploy
 	</wps:ProcessOffering>
 </wps:ProcessOfferings>
 ----
-== Deploy ==
-
-== Undeploy ==
 
 = Examples =
 
-== Deploy ==
+== Deploy Request By Reference ==
 
-== Undeploy ==
+[source,xml]
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ows:Identifier>DeployProcess</ows:Identifier>
+	<wps:Input id="ApplicationPackage">
+		
+		<wps:Reference mimeType="text/xml" xlink:href="http://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml"/>
+		
+	</wps:Input>
+	<wps:Output id="DeployProcessResponse" transmission="value"/>
+</wps:Execute>
+----
+
+== Deploy Request By Value ==
+
+[source,xml]
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ows:Identifier>DeployProcess</ows:Identifier>
+	<wps:Input id="ApplicationPackage">
+		<wps:Data>
+			<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:georss="http://www.georss.org/georss" xmlns:gml="http://www.opengis.net/gml" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:os="http://a9.com/-/spec/opensearch/1.1/" xml:lang="en">
+				[OWS Context FEED (removed for readability)]
+			</feed>
+		</wps:Data>
+	</wps:Input>
+	<wps:Output id="DeployProcessResponse" transmission="value"/>
+</wps:Execute>
+----
+
+== Deploy Response ==
+
+[source,xml]
+----
+<wps:Result xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <wps:JobID>2c312c11-d178-4810-a94f-04d254cebc67</wps:JobID>
+   <wps:Output id="DeployProcessResponse">
+      <wps:Data mimeType="text/xml">
+         <ns:DeployResult xmlns:ns="http://www.opengis.net/wps/2.0">
+            <ns:DeploymentDone>true</ns:DeploymentDone>
+         </ns:DeployResult>
+      </wps:Data>
+   </wps:Output>
+</wps:Result>
+----
+
+== Undeploy request ==
+
+[source,xml]
+----
+<?xml version="1.0" encoding="UTF-8"?>
+<wps:Execute xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:xlink="http://www.w3.org/1999/xlink" service="WPS" version="2.0.0" response="document" mode="sync" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<ows:Identifier>UndeployProcess</ows:Identifier>
+	<wps:Input id="ProcessIdentifier">
+		<wps:Data>
+			<wps:LiteralValue>LandCover</wps:LiteralValue>
+		</wps:Data>
+	</wps:Input>
+	<wps:Output id="UndeployProcessResponse" transmission="value"/>
+</wps:Execute>
+----
+
+== Undeploy response ==
+
+[source,xml]
+----
+<wps:Result xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+   <wps:JobID>8a020613-ea6c-4449-85c4-11a6a571883a</wps:JobID>
+   <wps:Output id="UndeployProcessResponse">
+      <wps:Data mimeType="text/xml"/>
+   </wps:Output>
+</wps:Result>
+----
