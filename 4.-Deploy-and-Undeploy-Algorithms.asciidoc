@@ -119,7 +119,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 	<wps:Input id="ApplicationPackage">
 		<wps:Data>
 			<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:georss="http://www.georss.org/georss" xmlns:gml="http://www.opengis.net/gml" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:os="http://a9.com/-/spec/opensearch/1.1/" xml:lang="en">
-				[OWS Context FEED (removed for readability)]
+				[OWS Context Feed content (removed for readability)]
 			</feed>
 		</wps:Data>
 	</wps:Input>
