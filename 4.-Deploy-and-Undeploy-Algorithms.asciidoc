@@ -2,7 +2,7 @@ Algorithms DeployProcess and UndeployProcess allows to perform the transactional
 
 Indeed, instead of new operations, the deployment and undeployment are performed using built-in WPS processes which acts exactly the same as the transactional operations.
 
-Note the example below are based on our sample LandCover Mapping Process (https://github.com/spacebel/WPS/wiki/1.-Demonstrated-Profile---Docker-Image[described here])
+Note the example below are based on our sample LandCover Mapping Process (https://github.com/spacebel/WPS/wiki/1.-Demonstrated-Profile---Docker-Image[described here]).
 
 = Process Descriptions =
 
