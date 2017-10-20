@@ -7,7 +7,7 @@ The Docker project sources are available on GitHub. The Docker Hub automatically
 * Source: https://github.com/spacebel/landcover[Git Project]
 * Docker Image: https://hub.docker.com/r/cnlspacebel/landcover/[Docker Hub Project]
 
-= Process Description:
+= Process Description
 
 The <wps:ProcessOffering> is used to describe the application (inputs, outputs, and information useful to the profile implementation). The description is shown below and may be downloaded here:  https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[LandCover Process Description].
 
