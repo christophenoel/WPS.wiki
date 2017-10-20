@@ -1,6 +1,34 @@
 The WPS ProcessDescription of the process may be provided using the usual format (wps:ProcessOffering). Also (for some project-specific reasons) using an OWS Context format (OWC) is possible.
 
-= Deploy Request Skeleton
+= Operations
+
+== Deploy
+
+[source,xml]
+----
+
+The DeployProcess operation is specified by the https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd[DeployProces schema]. A skeleton of the request is shown below: 
+
+<wps:DeployProcess  service="WPS" version="2.0.0" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:eoc="http://www.opengis.net/wps/2.0/profile/tb13/eoc" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <wps:ProcessOffering>
+  </wps:ProcessOffering>
+	<wps:DeploymentProfile>
+		<wps:DeploymentProfileName>XXX</wps:DeploymentProfileName>
+		<wps:ExecutionUnit>
+			<wps:Reference href="YYY"/>
+		</wps:ExecutionUnit>
+	</wps:DeploymentProfile>
+</wps:DeployProcess>
+----
+
+The deploy process operations includes the following elements:
+* ProcessOffering: description of the process to deploy
+* DeploymentProfile: the package or a reference to the application package. Note it also set the deployment profile name, which must be implemented by the specific implementation.
+
+
+== Undeploy
+
+The UndeployProcess operation is specified by the https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsUndeployProcess.xsd[DeployProces schema]. 
 
 = Examples 
 
