@@ -8,6 +8,9 @@ The Docker project sources are available on GitHub. The Docker Hub automatically
 * Docker Image: https://hub.docker.com/r/cnlspacebel/landcover/[Docker Hub Project]
 
 = Process Description:
+
+The <wps:ProcessOffering> is used to describe the application (inputs, outputs, and information useful to the profile implementation). The description is shown below and may be downloaded here:  https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[LandCover Process Description].
+
 [source,xml]
 ----
   <wps:ProcessOffering  jobControlOptions="async-execute dismiss" outputTransmission="value reference" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:ows="http://www.opengis.net/ows/2.0" xmlns:owc="http://www.opengis.net/owc/1.0" xmlns:eoc="http://www.opengis.net/wps/2.0/profile/tb13/eoc" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
