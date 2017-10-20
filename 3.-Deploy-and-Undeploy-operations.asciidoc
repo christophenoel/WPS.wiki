@@ -178,8 +178,10 @@ For readability the ApplicationContext shown above was extracted from the previo
 </ns:DeployResult>
 ----
 
-After deployment, the process may be executed as usual.
 == Execute Request Example
+
+After deployment, the process may be executed as usual.
+
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -204,6 +206,7 @@ After deployment, the process may be executed as usual.
 </wps:Execute>
 ----
 == Execute Response Example
+
 [source,xml]
 ----
 <wps:StatusInfo xsi:schemaLocation="http://www.opengis.net/wps/2.0 http://schemas.opengis.net/wps/2.0/wps.xsd" xmlns:wps="http://www.opengis.net/wps/2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
