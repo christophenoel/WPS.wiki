@@ -81,7 +81,7 @@ Deploy Request Example:
 	<wps:DeploymentProfile>
 		<wps:DeploymentProfileName>http://spacebel.be/profile/docker.xsd</wps:DeploymentProfileName>
 		<wps:ExecutionUnit>
-			<wps:Reference href="http://spacebel.be/profile/docker.xsd"/>
+			<wps:Reference href="registry.hub.docker.com/cnlspacebel/landcover"/>
 		</wps:ExecutionUnit>
 	</wps:DeploymentProfile>
 </wps:DeployProcess>
