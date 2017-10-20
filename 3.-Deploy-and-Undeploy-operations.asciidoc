@@ -1,5 +1,3 @@
-The WPS ProcessDescription of the process may be provided using the usual format (wps:ProcessOffering). Also (for some project-specific reasons) using an OWS Context format (OWC) is possible.
-
 = Operations
 
 == Deploy
