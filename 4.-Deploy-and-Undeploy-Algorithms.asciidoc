@@ -11,6 +11,8 @@ This section shows the process description (actually ProcessOffering) of the Dep
 
 == DeployProcess Description ==
 
+The DeployProcess takes as input an ApplicationPackage and returns a DeployProcessResponse output. Note that the DeployProcessResponse is exactly the transactional operation response as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsDeployProcess.xsd[xsd].
+
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
@@ -44,6 +46,8 @@ This section shows the process description (actually ProcessOffering) of the Dep
 ----
 
 == UndeployProcess Description ==
+
+The UndeployProcess takes as input an ProcessIdentifier and returns a UndeployProcessResponse output. Note that the UndeployProcessResponse is exactly the transactional operation response as defined in https://raw.githubusercontent.com/spacebel/common-xml/master/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t/wpsUndeployProcess.xsd[xsd].
 
 [source,xml]
 ----
