@@ -1,6 +1,6 @@
 = Operations
 
-The transactional extension adds 2 operations to the existing operations: DeployProcess (register and deploy an application to the backend), and UndeployProcess (unregister and undeploy the application). It also lightly modified the Capabilities response to include the supported Profiles.
+The WPS Transactional Extension adds 2 operations to the existing operations: DeployProcess (register and deploy an application to the backend), and UndeployProcess (unregister and undeploy the application). It also slightly modifies the Capabilities response to include the supported Deployment Profiles.
 
 == Deploy
 
