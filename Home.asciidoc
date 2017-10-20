@@ -1,2 +1,5 @@
 = Welcome to the WPS wiki. =
 
+Use the right-side menu to navigate in the Wiki pages.
+
+This implementation describes the transaction extension of the WPS (deploy and undeploy operations) and also an alternative implementation without extending WPS 2.0 (using algorithms to deploy/undeploy).
