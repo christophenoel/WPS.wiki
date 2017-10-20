@@ -4,7 +4,10 @@ Note the example below are based on our sample LandCover Mapping Process (https:
 
 = Process Descriptions =
 
-This section shows the process description (actually ProcessOffering) of the DeployProcess [(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/DeployProcess.xml)[xml]] and UndeployProcess [(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/UndeployProcess.xml)[xml]] algorithms.
+This section shows the process description (actually ProcessOffering) of the DeployProcess  and UndeployProcess  algorithms.
+
+* https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/DeployProcess.xml[DeployProcess XML]
+* https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/UndeployProcess.xml[UndeployProcess XML]
 
 DeployProcess description:
 [source,xml]
