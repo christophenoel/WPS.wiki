@@ -2,6 +2,10 @@ Algorithms DeployProcess and UndeployProcess allows to perform the transaction o
 
 Note the example below are based on our sample LandCover Mapping Process (https://github.com/spacebel/WPS/wiki/1.-Demonstrated-Profile---Docker-Image[described here])
 
+= Process Descriptions =
+
+This section shows the process description of the DeployProcess and UndeployProcess algorithms.
+
 == Deploy ==
 
 == Undeploy ==
