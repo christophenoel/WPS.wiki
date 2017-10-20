@@ -1,6 +1,8 @@
 = Spacebel WPS Transactional Extension - Wiki =
 
-This implementation describes the __Transactional WPS Extension__ (https://portal.opengeospatial.org/files/?artifact_id=74162[OGC 13-071r1]) (deploy and undeploy operations). 
+This project implements the __Transactional WPS Extension__ (https://portal.opengeospatial.org/files/?artifact_id=74162[OGC 13-071r1]) adapted to the WPS __2.0__ specification. The extension describes the DeployProcess and UndeployProcess operations.
+
+The implementation is based on 52°North WPS implementation. 
 
 This project includes a Docker profile that allows to deploy Docker Image on a Docker host. The sample process used by the demonstrator is the LandCover Mapping application described https://github.com/spacebel/WPS/wiki/2.-Our-Sample-Process:-EOC-Landcover[here].
 
