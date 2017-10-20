@@ -1,4 +1,4 @@
-Our demonstrator use the Land Cover Mapping application delivered in a Docker Image. LandCover Mapping is based on the Sentinel-2 processing workflow generated for the F-TEP platform
+Our implementation demonstrator deploy and execute the Land Cover Mapping application which is delivered as a Docker Image. The LandCover Mapping application is based on the Sentinel-2 processing workflow generated for the F-TEP platform
 
 = Docker Image
 
