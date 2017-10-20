@@ -47,11 +47,11 @@ The DeployProcess process takes as input an ApplicationPackage and returns a Dep
 </wps:ProcessOfferings>
 ----
 
-== DeployProcess Input ==
+== DeployProcess ApplicationPackage ==
 
 The WPS ApplicationPackage contains the Process Description of the WPS Process (e.g. LandCover) to be deployed. The package shall be provided using the usual WPS format, i.e a <wps:ProcessOffering> document. 
 
-For some project-specific reasons, the additional OWS Context format (OWC) has been introduced. The implementation  transforms OWC document into the usual ProcessOffering format. The OWC entries are included in the <ows:Metadata> element of the Process Description. You may compare the format looking at the LandCover example here :
+For some project-specific reasons, the additional __OWS Context format (OWC) is also supported__. The implementation  will simply transform the OWC document into the usual ProcessOffering format (with Atom Entries included in the <ows:Metadata> element). You may compare the format looking at the LandCover example here :
 https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-applicationPackage-owc.xml[OWC Format] - https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-eoc/src/main/resources/examples/landcover-processdescription.xml[WPS Format]
 
 == UndeployProcess Description ==
