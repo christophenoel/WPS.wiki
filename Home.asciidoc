@@ -1,4 +1,4 @@
-= Welcome to the WPS wiki. =
+= Welcome to the WPS Transactional Extension wiki. =
 
 Use the right-side menu to navigate in the Wiki pages.
 
