@@ -98,6 +98,8 @@ This section shows the process description (actually ProcessOffering) of the Dep
 
 == Deploy Request By Value ==
 
+In this example, the ApplicationPackage is passed directly by value. The document illustrated below was reduced for readability (by removing the OWC feed) but the whole XML example is available here: https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_DeployProcess_Request.xml[DeployProcess Request by Value]
+
 [source,xml]
 ----
 <?xml version="1.0" encoding="UTF-8"?>
