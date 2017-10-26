@@ -109,6 +109,7 @@ The UndeployProcess process takes as input a ProcessIdentifier and returns a Und
 	<wps:Output id="deployResult" transmission="value"/>
 </wps:Execute>
 ----
+(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_DeployProcess_Request_ref.xml[raw])
 
 == Deploy Request By Value ==
 
@@ -129,6 +130,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 	<wps:Output id="deployResult" transmission="value"/>
 </wps:Execute>
 ----
+(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_DeployProcess_Request_inline.xml[raw])
 
 == Deploy Response ==
 
@@ -145,6 +147,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
    </wps:Output>
 </wps:Result>
 ----
+(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_DeployProcess_Response.xml[raw])
 
 == Undeploy request ==
 
@@ -161,6 +164,7 @@ In this example, the ApplicationPackage is passed directly by value. The documen
 	<wps:Output id="undeployResult" transmission="reference"/>
 </wps:Execute>
 ----
+(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_UndeployProcess_Request.xml[raw])
 
 == Undeploy response ==
 
@@ -173,3 +177,4 @@ In this example, the ApplicationPackage is passed directly by value. The documen
    </wps:Output>
 </wps:Result>
 ----
+(https://raw.githubusercontent.com/spacebel/WPS/wps2.0-transactional/52n-wps-algorithm-deploy/src/main/resources/examples/Execute_UndeployProcess_Response.xml[raw])
