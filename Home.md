@@ -4,7 +4,7 @@ The implementation is based on 52°North WPS implementation. This project implem
 
 A presentation video of the project is available:
  
-[![Youtube Video](https://lh4.googleusercontent.com/8aIIIFl6LkBU8ffb89g9-qHbv4ZVmHwRHj5P430Pa3R7FQnIwWIBzRyiOvtXfjBJotx5h-18U3-ay6wLgui15aTbPKnjz3_aJfQgn4ytrNarBmTpB7k_XGdFdEWkOx3q5hWq1rx_)
+[![Youtube Video](https://lh4.googleusercontent.com/8aIIIFl6LkBU8ffb89g9-qHbv4ZVmHwRHj5P430Pa3R7FQnIwWIBzRyiOvtXfjBJotx5h-18U3-ay6wLgui15aTbPKnjz3_aJfQgn4ytrNarBmTpB7k_XGdFdEWkOx3q5hWq1rx_)](https://youtu.be/TqAa3GtzsfM)
  
 This project includes a Docker profile that allows to deploy Docker Image on a Docker host. The sample process used by the demonstrator is the LandCover Mapping application described [here](https://github.com/spacebel/WPS/wiki/2.-Our-Sample-Process:-EOC-Landcover).
 
