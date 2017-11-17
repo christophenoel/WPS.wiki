@@ -1,4 +1,4 @@
-# Spacebel WPS Transactional Extension - Wiki =
+# Spacebel WPS Transactional Extension - Wiki 
 
 The implementation is based on 52°North WPS implementation. This project implements the __Transactional WPS Extension__ [OGC 13-071r1](https://portal.opengeospatial.org/files/?artifact_id=74162) adapted to the WPS __2.0__ specification. The extension describes the DeployProcess and UndeployProcess operations and is based on 52°North WPS implementation.
 
