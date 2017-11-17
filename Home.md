@@ -1,4 +1,4 @@
-= Spacebel WPS Transactional Extension - Wiki =
+# Spacebel WPS Transactional Extension - Wiki =
 
 This project implements the __Transactional WPS Extension__ (https://portal.opengeospatial.org/files/?artifact_id=74162[OGC 13-071r1]) adapted to the WPS __2.0__ specification. The extension describes the DeployProcess and UndeployProcess operations.
 
