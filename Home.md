@@ -4,7 +4,7 @@ This project implements the __Transactional WPS Extension__ [OGC 13-071r1](https
 
 A presentation video of the project is available:
  
-[![Youtube Video](https://i.ytimg.com/vi/TqAa3GtzsfM/2.jpg?time=1510910575998)](https://youtu.be/TqAa3GtzsfM)
+[![Youtube Video](https://i.ytimg.com/vi/TqAa3GtzsfM/maxresdefault.jpg)](https://youtu.be/TqAa3GtzsfM)
  
 The implementation is based on 52°North WPS implementation. 
 
