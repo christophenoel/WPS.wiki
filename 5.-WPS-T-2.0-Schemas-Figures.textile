@@ -1,3 +1,5 @@
+The schemas of the WPS Transactional Extension (illustrated below) are available at "https://github.com/spacebel/common-xml/tree/spacebel-transactional/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t":https://github.com/spacebel/common-xml/tree/spacebel-transactional/52n-ogc-schema/src/main/resources/META-INF/xml/wps/t
+
 h2. DeployProcess
 
 !https://lh6.googleusercontent.com/MXO7i_smHDncVHhXQEuY-U_k7WIlpoLQ2BhNMpwNdsIU94rBQm5RKb5QsBOksiUZs7pMHUq5IhYSChk27t7R0znqh0Bbg_c8V3zekBzxAm71ri_DOCrCm9mMB79YeGWIzR2CWOAV!
